@@ -157,28 +157,6 @@ TROUBLESHOOTING
   ;port=YOUR_PORT to the PDO connection string in config.php.
 - Duplicate account: Log in with the existing email or register another test email.
 
-QUICK VIVA QUESTIONS
-Q. What is DOM manipulation?
-A. JavaScript reads and updates HTML elements without reloading the page.
-Q. Why use getElementById()?
-A. It returns an element by its unique HTML ID. We use it to read calculator
-   values, update the result and show or hide the password.
-Q. Difference between JavaScript and PHP?
-A. JavaScript runs in the browser; PHP runs on Apache and talks to MySQL.
-Q. What is a session?
-A. Server-side storage of login state; the browser stores a session identifier.
-Q. Why use a foreign key?
-A. To link each fitness plan to a valid user and preserve database consistency.
-Q. Why prepare SQL statements?
-A. Parameterized queries separate untrusted input from SQL commands.
-Q. Why hash passwords?
-A. The actual password isn't stored directly; password_verify compares it securely.
-Q. Is the calculate button JavaScript or PHP?
-A. JS shows the live preview; PHP validates and recalculates on submission, then saves.
-Q. Why does body type not change the calorie formula?
-A. The body build is self-reported and does not establish energy needs. The
-   documented formula uses weight, height, age, sex constant and activity factor.
-
 TESTING
 Optional JavaScript tests (requires Node.js only for testing; not for running the app):
     node tests/calculator.test.js
