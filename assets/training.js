@@ -10,7 +10,8 @@ if (clock) {
         const ms = elapsed + (interval === null ? 0 : Date.now() - started);
         const seconds = Math.floor(ms / 1000);
         display.textContent = [Math.floor(seconds / 60), seconds % 60]
-            .map(value => String(value).padStart(2, '0')).join(':');
+            .map((value) => String(value).padStart(2, '0'))
+            .join(':');
     }
 
     function stop() {
