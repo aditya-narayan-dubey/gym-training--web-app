@@ -37,10 +37,15 @@ $optional = 'Optional recovery. Pick a comfortable activity or take the day off.
 $guidance = [
     'beginner' => [
         0 => 'Use a stable chair or bench for squats and a light band for rows.',
-        1 => $choose, 2 => $optional, 4 => $choose,
+        1 => $choose,
+        2 => $optional,
+        4 => $choose,
         5 => 'Spend 10–15 minutes total on mobility. Alternate sides and take breaks.'
     ],
-    'intermediate' => [2 => 'Walk first, then spend the remaining time on mobility. Aim for 20–30 minutes total.', 5 => $choose],
+    'intermediate' => [
+        2 => 'Walk first, then spend the remaining time on mobility. Aim for 20–30 minutes total.',
+        5 => $choose
+    ],
     'advanced' => [3 => $optional]
 ];
 // Only override the shared volume when a session needs a time split.
