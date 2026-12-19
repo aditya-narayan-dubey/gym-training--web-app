@@ -1,0 +1,27 @@
+-- Import this file in phpMyAdmin. It will create the database and tables.
+CREATE DATABASE IF NOT EXISTS gym_training CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE gym_training;
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(80) NOT NULL,
+    email VARCHAR(190) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS fitness_plans (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    user_id INT UNSIGNED NOT NULL UNIQUE,
+    age TINYINT UNSIGNED NOT NULL,
+    sex VARCHAR(10) NOT NULL,
+    height_cm DECIMAL(5,1) NOT NULL,
+    weight_kg DECIMAL(5,1) NOT NULL,
+    body_type VARCHAR(20) NOT NULL,
+    activity VARCHAR(20) NOT NULL,
+    experience VARCHAR(20) NOT NULL,
+    food_preference VARCHAR(20) NOT NULL,
+    calories INT UNSIGNED NOT NULL,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);

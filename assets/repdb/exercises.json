@@ -1,0 +1,380 @@
+{
+    "overhead-triceps-stretch":  {
+                                     "images":  [
+                                                    "overhead-triceps-stretch-main.webp"
+                                                ],
+                                     "name":  "Overhead Triceps Stretch",
+                                     "steps":  [
+                                                   "Raise one arm overhead and bend the elbow.",
+                                                   "Let your hand drop down behind your head.",
+                                                   "Use the other hand to press the bent elbow back.",
+                                                   "Hold for 20 to 30 seconds, breathing steadily.",
+                                                   "Switch sides and repeat."
+                                               ]
+                                 },
+    "glute-bridge":  {
+                         "images":  [
+                                        "glute-bridge-start.webp",
+                                        "glute-bridge-peak.webp"
+                                    ],
+                         "name":  "Glute Bridge",
+                         "steps":  [
+                                       "Lie on your back with knees bent and feet flat on the floor.",
+                                       "Drive your hips up by squeezing your glutes.",
+                                       "Hold briefly at the top with hips fully extended.",
+                                       "Lower your hips back down with control.",
+                                       "Repeat."
+                                   ]
+                     },
+    "leg-press":  {
+                      "images":  [
+                                     "leg-press-start.webp",
+                                     "leg-press-peak.webp"
+                                 ],
+                      "name":  "Leg Press",
+                      "steps":  [
+                                    "Sit in the leg press machine with feet shoulder-width apart on the platform.",
+                                    "Release the safety catches and lower the platform by bending your knees.",
+                                    "Push the platform back up until legs are nearly straight.",
+                                    "Do not lock your knees at the top.",
+                                    "Repeat."
+                                ]
+                  },
+    "seated-cable-row":  {
+                             "images":  [
+                                            "seated-cable-row-start.webp",
+                                            "seated-cable-row-peak.webp"
+                                        ],
+                             "name":  "Seated Cable Row",
+                             "steps":  [
+                                           "Sit at the cable row station and place your feet on the footrests.",
+                                           "Grip the handle and sit upright with a slight forward lean.",
+                                           "Drive your elbows back and pull the handle toward your lower abdomen.",
+                                           "Squeeze your shoulder blades together at the end of the pull.",
+                                           "Extend your arms under control back to the starting position.",
+                                           "Repeat for the desired number of reps."
+                                       ]
+                         },
+    "squat":  {
+                  "images":  [
+                                 "squat-start.webp",
+                                 "squat-peak.webp"
+                             ],
+                  "name":  "Barbell Back Squat",
+                  "steps":  [
+                                "Position the bar on your upper traps.",
+                                "Unrack and step back, feet shoulder-width apart.",
+                                "Brace your core and squat down until thighs are parallel.",
+                                "Drive through your heels to stand back up.",
+                                "Repeat."
+                            ]
+              },
+    "push-up":  {
+                    "images":  [
+                                   "push-up-start.webp",
+                                   "push-up-peak.webp"
+                               ],
+                    "name":  "Push-Up",
+                    "steps":  [
+                                  "Start in a high plank position with hands shoulder-width apart.",
+                                  "Lower your body until your chest nearly touches the floor.",
+                                  "Push back up to the starting position.",
+                                  "Keep your body in a straight line throughout.",
+                                  "Repeat."
+                              ]
+                },
+    "db-bench-press":  {
+                           "images":  [
+                                          "db-bench-press-start.webp",
+                                          "db-bench-press-peak.webp"
+                                      ],
+                           "name":  "Dumbbell Bench Press",
+                           "steps":  [
+                                         "Lie on a flat bench holding a dumbbell in each hand at chest level.",
+                                         "Press the dumbbells up until your arms are fully extended.",
+                                         "Lower them slowly back to the start.",
+                                         "Repeat."
+                                     ]
+                       },
+    "face-pull":  {
+                      "images":  [
+                                     "face-pull-start.webp",
+                                     "face-pull-peak.webp"
+                                 ],
+                      "name":  "Cable Face Pull",
+                      "steps":  [
+                                    "Attach a rope to a high cable pulley.",
+                                    "Pull the rope toward your face, separating the ends.",
+                                    "Squeeze your rear deltoids and external rotators.",
+                                    "Return to the starting position with control.",
+                                    "Repeat."
+                                ]
+                  },
+    "seated-leg-curl":  {
+                            "images":  [
+                                           "seated-leg-curl-start.webp",
+                                           "seated-leg-curl-peak.webp"
+                                       ],
+                            "name":  "Seated Leg Curl",
+                            "steps":  [
+                                          "Adjust the seat back and ankle pad so your knees align with the machine\u0027s pivot point.",
+                                          "Sit upright, place the backs of your ankles on top of the pad, and grip the handles.",
+                                          "Curl your lower legs down and back under the seat as far as the machine allows.",
+                                          "Pause at peak contraction, then return the weight slowly to the starting position.",
+                                          "Repeat for the desired reps."
+                                      ]
+                        },
+    "single-arm-db-row":  {
+                              "images":  [
+                                             "single-arm-db-row-start.webp",
+                                             "single-arm-db-row-peak.webp"
+                                         ],
+                              "name":  "Single-Arm Dumbbell Row",
+                              "steps":  [
+                                            "Place one knee and hand on a bench for support.",
+                                            "Hold a dumbbell in the other hand with arm extended.",
+                                            "Pull the dumbbell up toward your hip, squeezing your shoulder blade.",
+                                            "Lower the dumbbell with control.",
+                                            "Repeat on both sides."
+                                        ]
+                          },
+    "incline-db-press":  {
+                             "images":  [
+                                            "incline-db-press-start.webp",
+                                            "incline-db-press-peak.webp"
+                                        ],
+                             "name":  "Incline Dumbbell Press",
+                             "steps":  [
+                                           "Set bench to 30-degree incline and sit back with dumbbells at shoulder level.",
+                                           "Press dumbbells up and together until arms are fully extended.",
+                                           "Lower dumbbells back to shoulder level with control.",
+                                           "Repeat."
+                                       ]
+                         },
+    "db-goblet-squat":  {
+                            "images":  [
+                                           "db-goblet-squat-start.webp",
+                                           "db-goblet-squat-peak.webp"
+                                       ],
+                            "name":  "Dumbbell Goblet Squat",
+                            "steps":  [
+                                          "Stand with your feet slightly wider than shoulder-width and your toes turned out a little.",
+                                          "Hold one dumbbell vertically at your chest, with both hands cupped under the top end and your elbows pointing down.",
+                                          "Brace your trunk and sit your hips back and down, keeping your chest tall and the dumbbell close to your body.",
+                                          "Lower until your thighs are at least parallel to the floor, with your knees tracking over your toes and your heels flat.",
+                                          "Pause briefly in the bottom position, then drive through your whole foot to stand back up.",
+                                          "Repeat for the planned repetitions without letting the dumbbell drift away from your chest."
+                                      ]
+                        },
+    "bicep-curl":  {
+                       "images":  [
+                                      "bicep-curl-start.webp",
+                                      "bicep-curl-peak.webp"
+                                  ],
+                       "name":  "Dumbbell Bicep Curl",
+                       "steps":  [
+                                     "Stand holding dumbbells at your sides, palms forward.",
+                                     "Curl the weights up toward your shoulders.",
+                                     "Squeeze at the top, then lower under control.",
+                                     "Repeat."
+                                 ]
+                   },
+    "dumbbell-shoulder-press":  {
+                                    "images":  [
+                                                   "dumbbell-shoulder-press-start.webp",
+                                                   "dumbbell-shoulder-press-peak.webp"
+                                               ],
+                                    "name":  "Dumbbell Shoulder Press",
+                                    "steps":  [
+                                                  "Sit or stand holding dumbbells at shoulder height, palms facing forward.",
+                                                  "Press both dumbbells overhead until arms are fully extended.",
+                                                  "Keep your core braced and avoid arching your lower back.",
+                                                  "Lower the dumbbells under control back to shoulder height.",
+                                                  "Do not let the dumbbells drift behind your head.",
+                                                  "Repeat for the desired number of reps."
+                                              ]
+                                },
+    "standing-calf-stretch":  {
+                                  "images":  [
+                                                 "standing-calf-stretch-main.webp"
+                                             ],
+                                  "name":  "Standing Calf Stretch",
+                                  "steps":  [
+                                                "Step one foot back into a staggered stance.",
+                                                "Keep the back leg straight and the heel pressed down.",
+                                                "Bend the front knee and lean your weight forward.",
+                                                "Hold for 20 to 30 seconds, breathing steadily.",
+                                                "Switch sides and repeat."
+                                            ]
+                              },
+    "bench-press":  {
+                        "images":  [
+                                       "bench-press-start.webp",
+                                       "bench-press-peak.webp"
+                                   ],
+                        "name":  "Barbell Bench Press",
+                        "steps":  [
+                                      "Lie flat on a bench with your eyes under the bar.",
+                                      "Grip the bar slightly wider than shoulder-width.",
+                                      "Unrack the bar and lower it to your mid-chest.",
+                                      "Press the bar back up to full arm extension.",
+                                      "Repeat for the desired number of reps."
+                                  ]
+                    },
+    "walking":  {
+                    "images":  [
+                                   "walking-main.webp"
+                               ],
+                    "name":  "Walking",
+                    "steps":  [
+                                  "Stand tall with your weight over the middle of your feet and your shoulders relaxed, not pulled back.",
+                                  "Step forward and land on your heel, then roll through the foot and push off the ball and toes.",
+                                  "Keep at least one foot on the ground at all times — as soon as both leave the floor you are running, not walking.",
+                                  "Let your arms swing naturally from the shoulder, opposite arm to opposite leg, with the elbows softly bent.",
+                                  "Look ahead rather than down at your feet, and breathe through a steady, repeatable rhythm.",
+                                  "Continue for the desired time or distance, picking a pace at which you could still hold a conversation."
+                              ]
+                },
+    "step-ups":  {
+                     "images":  [
+                                    "step-ups-start.webp",
+                                    "step-ups-peak.webp"
+                                ],
+                     "name":  "Step Ups",
+                     "steps":  [
+                                   "Stand facing a sturdy box or bench.",
+                                   "Place one foot fully on the box surface.",
+                                   "Drive through that heel to lift your body onto the box.",
+                                   "Bring your trailing foot up to stand fully on the box.",
+                                   "Step back down leading with the same foot.",
+                                   "Alternate legs or complete all reps on one side before switching."
+                               ]
+                 },
+    "standing-calf-raise":  {
+                                "images":  [
+                                               "standing-calf-raise-start.webp",
+                                               "standing-calf-raise-peak.webp"
+                                           ],
+                                "name":  "Standing Calf Raise",
+                                "steps":  [
+                                              "Stand on the edge of a platform or calf raise machine.",
+                                              "Lower heels below the platform.",
+                                              "Push up onto your toes.",
+                                              "Lower slowly.",
+                                              "Repeat."
+                                          ]
+                            },
+    "stationary-bike":  {
+                            "images":  [
+                                           "stationary-bike-main.webp"
+                                       ],
+                            "name":  "Stationary Bike",
+                            "steps":  [
+                                          "Set the saddle height so your knee stays slightly bent at the bottom of the pedal stroke, then sit down and place the balls of your feet on the pedals.",
+                                          "Take the handlebars with a relaxed grip and sit tall, with your back neutral and your shoulders down.",
+                                          "Push one pedal down and forward while the other rises, keeping the effort in your legs rather than pulling on the bars.",
+                                          "Keep pedalling in a smooth, even circle at a steady cadence, breathing in rhythm with the stroke.",
+                                          "Adjust the resistance to hold your target effort, and continue for the desired time or distance."
+                                      ]
+                        },
+    "standing-adductor-stretch":  {
+                                      "images":  [
+                                                     "standing-adductor-stretch-main.webp"
+                                                 ],
+                                      "name":  "Standing Adductor Stretch",
+                                      "steps":  [
+                                                    "Stand with your feet about twice shoulder-width apart and your toes pointing forward.",
+                                                    "Put your hands on the bent knee or in front of you for support.",
+                                                    "Bend one knee and shift your hips sideways over that leg, keeping the other leg straight.",
+                                                    "Keep your chest up and both feet flat on the floor.",
+                                                    "Sink down until you feel a stretch along the inner thigh of the straight leg and hold it.",
+                                                    "Shift to the other side and repeat."
+                                                ]
+                                  },
+    "wall-push-ups":  {
+                          "images":  [
+                                         "wall-push-ups-start.webp",
+                                         "wall-push-ups-peak.webp"
+                                     ],
+                          "name":  "Wall Push Ups",
+                          "steps":  [
+                                        "Stand facing a wall and place your palms on it at shoulder height.",
+                                        "Step your feet back until your arms are fully extended.",
+                                        "Bend your elbows to bring your chest toward the wall.",
+                                        "Keep your body in a straight line throughout.",
+                                        "Press back to the starting position.",
+                                        "Repeat for the desired number of reps."
+                                    ]
+                      },
+    "box-squat":  {
+                      "images":  [
+                                     "box-squat-start.webp",
+                                     "box-squat-peak.webp"
+                                 ],
+                      "name":  "Box Squat",
+                      "steps":  [
+                                    "Stand in front of a box or bench, feet shoulder-width apart, with your arms extended forward for balance.",
+                                    "Push your hips back and bend your knees, sitting back toward the box rather than straight down.",
+                                    "Touch the box lightly with your glutes without collapsing onto it.",
+                                    "Drive through your feet to stand back up, squeezing your glutes at the top.",
+                                    "Repeat for the desired number of reps."
+                                ]
+                  },
+    "tricep-pushdown":  {
+                            "images":  [
+                                           "tricep-pushdown-start.webp",
+                                           "tricep-pushdown-peak.webp"
+                                       ],
+                            "name":  "Cable Tricep Pushdown",
+                            "steps":  [
+                                          "Stand facing a cable machine with a straight bar attachment.",
+                                          "Grip the bar and pin your elbows to your sides.",
+                                          "Push the bar down until your arms are fully extended.",
+                                          "Slowly return to the starting position.",
+                                          "Repeat."
+                                      ]
+                        },
+    "lat-pulldown":  {
+                         "images":  [
+                                        "lat-pulldown-start.webp",
+                                        "lat-pulldown-peak.webp"
+                                    ],
+                         "name":  "Lat Pulldown",
+                         "steps":  [
+                                       "Sit at the lat pulldown machine with thighs secured under the pads.",
+                                       "Grip the wide bar with an overhand grip.",
+                                       "Pull the bar down to your upper chest, squeezing your lats.",
+                                       "Slowly return the bar to the starting position.",
+                                       "Repeat."
+                                   ]
+                     },
+    "reverse-lunge":  {
+                          "images":  [
+                                         "reverse-lunge-start.webp",
+                                         "reverse-lunge-peak.webp"
+                                     ],
+                          "name":  "Reverse Lunge",
+                          "steps":  [
+                                        "Stand holding dumbbells at your sides.",
+                                        "Step one leg back and lower your knee toward the floor.",
+                                        "Lower until your front thigh is parallel to the floor.",
+                                        "Push through your front heel to return to standing.",
+                                        "Repeat on both sides."
+                                    ]
+                      },
+    "banded-standing-row":  {
+                                "images":  [
+                                               "banded-standing-row-start.webp",
+                                               "banded-standing-row-peak.webp"
+                                           ],
+                                "name":  "Banded Standing Row",
+                                "steps":  [
+                                              "Anchor a resistance band at about chest height, stand facing it with one end in each hand, and step back until the band is under light tension.",
+                                              "Stand tall with your feet hip-width apart and your knees slightly bent, with your arms stretched out in front of you.",
+                                              "Pull your elbows back along your sides and bring your hands toward your lower ribs.",
+                                              "Squeeze your shoulder blades together at the end of the pull without shrugging.",
+                                              "Slowly stretch your arms forward again, resisting the band.",
+                                              "Complete the planned repetitions."
+                                          ]
+                            }
+}
