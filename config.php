@@ -14,11 +14,13 @@ try {
     ]);
 } catch (PDOException $e) {
     http_response_code(500);
-    exit('Database connection failed. Start MySQL in XAMPP, import database.sql in phpMyAdmin and check config.php.');
+    exit(
+        'Database connection failed. Start MySQL in XAMPP, import database.sql in phpMyAdmin and check config.php.'
+    );
 }
 
 function h($value) {
-    return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');
+    return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
 }
 function redirect($page) {
     header('Location: ' . $page);
@@ -31,8 +33,9 @@ function csrf_token() {
     return $_SESSION['csrf_token'];
 }
 function verify_csrf() {
-    return isset($_POST['csrf_token']) && is_string($_POST['csrf_token'])
-        && hash_equals(csrf_token(), $_POST['csrf_token']);
+    return isset($_POST['csrf_token']) &&
+        is_string($_POST['csrf_token']) &&
+        hash_equals(csrf_token(), $_POST['csrf_token']);
 }
 function require_login() {
     if (empty($_SESSION['user_id'])) {
